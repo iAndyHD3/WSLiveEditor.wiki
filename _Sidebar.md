@@ -4,5 +4,6 @@
 * Actions:
 - [[ADD|ADD]]
 - [[REMOVE|REMOVE]]
+- [[COLOR_CHANNEL|COLOR_CHANNEL]]
 * Response:
 - [[Response|Response]]
