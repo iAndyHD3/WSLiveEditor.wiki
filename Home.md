@@ -1,0 +1,11 @@
+WSLiveEditor is a helpful tool for quick testing levels that are generated programmatically by a tool, by opening a Websocket Server it allows to remove old objects and add new ones without needing to re-open the editor or restart the game.
+
+# Table of content:
+* [[Examples|Examples]]
+* [[FAQ|FAQ]]
+* Request
+  - [[ADD|ADD]]
+  - [[REMOVE|REMOVE]]
+* Response
+  - [[Response|Response]]
+
