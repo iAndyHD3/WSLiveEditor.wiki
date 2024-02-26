@@ -1,8 +1,8 @@
 - [[Home|Home]]
-- [[How to use this mod|How-to-use-this-mod]]
+- [[Examples|Examples]]
 - [[FAQ|FAQ]]
-* Request :
-- [[ADD request|ADD-request]]
-- [[REMOVE request|REMOVE-request]]
-* Response :
+* Actions:
+- [[ADD|ADD]]
+- [[REMOVE|REMOVE]]
+* Response:
 - [[Response|Response]]
