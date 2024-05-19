@@ -1,9 +1,9 @@
-- [[Home|Home]]
-- [[Examples|Examples]]
-- [[FAQ|FAQ]]
-* Actions:
-- [[ADD|ADD]]
-- [[REMOVE|REMOVE]]
-- [[COLOR_CHANNEL|COLOR_CHANNEL]]
-* Response:
-- [[Response|Response]]
+* [[Examples|Examples]]
+* [[FAQ|FAQ]]
+* Actions
+  - [[ADD_OBJECTS|ADD_OBJECTS]]
+  - [[REMOVE_OBJECTS|REMOVE_OBJECTS]]
+  - [[GET_LEVEL_STRING|GET_LEVEL_STRING]]
+  - [[COLOR_CHANNEL|COLOR_CHANNEL]]
+* Response
+  - [[Response|Response]]
