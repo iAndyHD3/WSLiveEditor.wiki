@@ -8,7 +8,6 @@ or error:
 ```json
 {
   "status": "error",
-  "error": "InvalidJson",
-  "message": "'action' field is missing or is the wrong type"
+  "message": "action type not found"
 }
 ```

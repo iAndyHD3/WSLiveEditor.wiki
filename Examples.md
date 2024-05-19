@@ -54,6 +54,3 @@ This will open a connection to the websocket server, then send a list of string 
 # Javascript
 
 [examples](https://github.com/iAndyHD3/WSLiveEditor/tree/geode/examples/js)
-
-# Other language
-Other language may have websocket libraries, but they can't all fit in this page. You will need to search yourself.

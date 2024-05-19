@@ -3,10 +3,10 @@ WSLiveEditor is a helpful tool for quick testing levels that are generated progr
 # Table of content:
 * [[Examples|Examples]]
 * [[FAQ|FAQ]]
-* Request
-  - [[ADD|ADD]]
-  - [[REMOVE|REMOVE]]
+* Actions
+  - [[ADD_OBJECTS|ADD_OBJECTS]]
+  - [[REMOVE_OBJECTS|REMOVE_OBJECTS]]
+  - [[GET_LEVEL_STRING|GET_LEVEL_STRING]]
   - [[COLOR_CHANNEL|COLOR_CHANNEL]]
 * Response
   - [[Response|Response]]
-

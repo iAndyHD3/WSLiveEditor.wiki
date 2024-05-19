@@ -1,13 +1,13 @@
-# ADD Action
-The ADD action contains the following information:
-* The type of action (ADD)
+# ADD_OBJECTS Action
+The ADD_OBJECTS action contains the following information:
+* The type of action (ADD_OBJECTS)
 * The objects to add (in object string format)
 * Optional: The `close` key (close the connection after sending the message)
 
 #### Example
 ```json
 {
-  "action": "ADD",
+  "action": "ADD_OBJECTS",
   "objects": "1,1,2,60,3,90,57,1.9999",
   "close": true
 }

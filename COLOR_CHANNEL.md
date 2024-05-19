@@ -1,7 +1,12 @@
+
+# REMOVED IN 2.0! Might be added in a later update
+
+
 # COLOR_CHANNEL Action
-The COLOR_CHANNEL action contains the following information:
-- The type of action (COLOR_CHANNEL)
+The `COLOR_CHANNEL` action contains the following information:
+- The type of action (`COLOR_CHANNEL`)
 - The color channels arrray
+
 
 ### Required keys
 - color channel id (id)
