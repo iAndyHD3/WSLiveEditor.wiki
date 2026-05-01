@@ -8,5 +8,6 @@ WSLiveEditor is a helpful tool for quick testing levels that are generated progr
   - [[REMOVE_OBJECTS|REMOVE_OBJECTS]]
   - [[GET_LEVEL_STRING|GET_LEVEL_STRING]]
   - [[COLOR_CHANNEL|COLOR_CHANNEL]]
+  - [[REPLACE_LEVEL_STRING|REPLACE_LEVEL_STRING]]
 * Response
   - [[Response|Response]]
